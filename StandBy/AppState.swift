@@ -28,7 +28,7 @@ final class AppState: ObservableObject {
         hasLocation && hasCalendar && hasNotifications
     }
 
-    init() {m
+    init() {
         refreshPermissions()
     }
 
