@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>UIAppFonts</key>
+	<array>
+		<string>geist_light.ttf</string>
+		<string>geist_regular.ttf</string>
+		<string>geist_thing.ttf</string>
+		<string>geistmedium.ttf</string>
+		<string>geistmono.ttf</string>
+		<string>inter.ttf</string>
+		<string>intersemibold.ttf</string>
+		<string>ndot.otf</string>
+		<string>neo.otf</string>
+		<string>nstyle4.ttf</string>
+		<string>ntype82heading.otf</string>
+		<string>pixcel.otf</string>
+		<string>slime.otf</string>
+		<string>underground.otf</string>
+	</array>
+</dict>
+</plist>
